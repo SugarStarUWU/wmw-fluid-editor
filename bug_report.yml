@@ -1,0 +1,39 @@
+name: 问题反馈
+description: 报告编辑器、构建或游戏运行中的问题
+title: '[Bug] '
+body:
+  - type: input
+    id: editor
+    attributes:
+      label: 编辑器版本
+      placeholder: '例如 0.9.3'
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows / 手机 / 模拟器环境
+      placeholder: '例如 Windows 11 x64；或 MuMu 版本和 Android 版本'
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 问题发生阶段
+      options:
+        - 启动编辑器
+        - 导入或保存工程
+        - 图片或音效
+        - 生成 APK
+        - 安装或游戏运行
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤、预期结果与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误文字或相关日志
+      description: 可以附必要截图；不要公开上传游戏 APK、存档、私人签名或无关个人资料。

@@ -1,0 +1,27 @@
+{
+  "abi": "arm64-v8a",
+  "size": 86800,
+  "alignment": 4096,
+  "exports": {
+    "soil_clear_cell": 66168,
+    "soil_protect_cell": 67400,
+    "soil_rebuild_begin": 67552,
+    "soil_rebuild_end": 67584,
+    "soil_pair": 67620,
+    "soil_support": 68428,
+    "soil_prepare": 68708,
+    "soil_release": 69296,
+    "soil_redraw": 69712,
+    "soil_seed": 69976,
+    "soil_contact": 70564,
+    "soil_surface_contact": 71960,
+    "soil_tick": 72772,
+    "soil_mesh_begin": 77200,
+    "soil_mesh_end": 77400,
+    "soil_mesh_region": 77556,
+    "soil_debug_stats": 77988,
+    "soil_paint": 78524
+  },
+  "relocations": 0,
+  "ABI": "AAPCS64"
+}

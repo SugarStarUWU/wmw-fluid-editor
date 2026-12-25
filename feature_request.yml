@@ -1,0 +1,15 @@
+name: 功能建议
+description: 提出流体、地形、机关或编辑体验的改进建议
+title: '[Feature] '
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: 希望增加什么功能，准备怎样使用？
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 示例或参考
+      description: 可描述一个关卡中的实际用途。

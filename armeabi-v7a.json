@@ -1,0 +1,27 @@
+{
+  "abi": "armeabi-v7a",
+  "size": 22868,
+  "alignment": 4096,
+  "exports": {
+    "soil_clear_cell": 616,
+    "soil_protect_cell": 1232,
+    "soil_rebuild_begin": 1412,
+    "soil_rebuild_end": 1460,
+    "soil_pair": 1512,
+    "soil_support": 2356,
+    "soil_prepare": 2640,
+    "soil_release": 3208,
+    "soil_redraw": 3680,
+    "soil_seed": 3924,
+    "soil_contact": 4488,
+    "soil_surface_contact": 5976,
+    "soil_tick": 6868,
+    "soil_mesh_begin": 11468,
+    "soil_mesh_end": 11700,
+    "soil_mesh_region": 11892,
+    "soil_debug_stats": 12392,
+    "soil_paint": 12984
+  },
+  "relocations": 0,
+  "ABI": "AAPCS32 softfp ARM mode"
+}
